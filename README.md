@@ -5,9 +5,9 @@
 
 ## Скачать
 
-➡️ **[Скачать последнюю версию (APK)](https://github.com/abbats/gymsay-downloads/releases/latest/download/GymSay.apk)**
+➡️ **[Скачать последнюю версию (APK)](https://github.com/abbats/gymsay-downloads/releases/download/apk/GymSay.apk)**
 
-Все версии: [Releases](https://github.com/abbats/gymsay-downloads/releases)
+Ссылка всегда одна и та же — по ней всегда текущая версия.
 
 ### Как установить
 
@@ -20,4 +20,4 @@
 ---
 
 **English:** GymSay is a hands-free, voice-driven workout log.
-[Download the latest APK](https://github.com/abbats/gymsay-downloads/releases/latest/download/GymSay.apk).
+[Download the latest APK](https://github.com/abbats/gymsay-downloads/releases/download/apk/GymSay.apk).
